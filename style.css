@@ -43,8 +43,18 @@ body {
 
 #modelo {
     display: flex;
+    flex-wrap:wrap;
+    flex-direction: row;
+    background-color:darkgrey;
+    justify-content: center;
+    align-content: center;
+    gap: 10px;
     figure {
         img {
+            display:flex;
+            flex-direction:column;
+            background-color:springgreen;
+            text-align:center;
             margin: 10px;
             padding: 10px;
             border: black 2px solid;
