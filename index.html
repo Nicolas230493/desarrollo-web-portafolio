@@ -1,12 +1,14 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Curso de Desarrollo Web - Udemy</title>
     <link rel="stylesheet" href="style.css">
-    <script src="javascript.js"></script>
+    <script src="javascript.js" defer></script>
 </head>
+
 <body>
     <header>
         <nav>
@@ -18,49 +20,67 @@
         </nav>
     </header>
     <main style="padding-top: 65px;">
-    <h1>Curso HTML - CSS - Javascript</h1>
+        <h1 id="title">Curso HTML - CSS - Javascript</h1>
     </main>
-    <article>
-    <p>Curso enfocado a principiantes del desarrollo web</p>
-    <h3>Habilidades que se aprenderan</h3>
-    <a href="programa administracion I 2022.pdf" download="programa administracion I">Descarga aca el temario detallado</a>
-    </article>
-    <ul>
-        <li>Creacion Basica de un Sitio Web</li>
-        <li>Diseño Basico</li>
-        <li>Elementos Javascript</li>
-    </ul>
-    <h3>Temario</h3>
-    <ol>
-        <div id="modelo">
-        <li>HTML</li> 
-        <a target="_blank" href="https://es.wikipedia.org/wiki/HTML">
-        <figure>
-            <img src="HTML5_logo_and_wordmark.svg.webp" alt="logo html" width="300px" height="auto"></a>
-            <figcaption>Logo HTML</figcaption>
-        </figure>
-        <li>CSS</li> 
-        <a target="_blank" href="https://es.wikipedia.org/wiki/CSS">
-        <figure>    
-            <img src="descarga.png" alt="logo css" width="300px" height="auto"></a>
-            <figcaption>Logo CSS</figcaption>
-        </figure>
-        <li>Javascript</li> 
-        <a target="_blank" href="https://es.wikipedia.org/wiki/Javascript">
-        <figure>    
-            <img src="JavaScript-logo-600x375.png" alt="javascript logo" width="300px" height="auto"></a>
-            <figcaption>Logo Javascript</figcaption>
-        </figure>
+    <div id="home">
+        <div id="home1">
+            <h3 class="divhome">¿A quién va dirigido?</h3>
+            <article>
+                <p class="divhome">Curso enfocado a principiantes del desarrollo web</p>
+                <h3 class="divhome" id="skills">Habilidades que se aprenderan</h3>
+                <a href="programa%20administracion%20I%202022.pdf" download="programa administracion I">Descarga aca el
+                    temario detallado</a>
+            </article>
         </div>
+        <div id="home2">
+            <ul class="divhome">
+                <li class="divhome">Creacion Basica de un Sitio Web</li>
+                <li class="divhome">Diseño Basico</li>
+                <li class="divhome">Elementos Javascript</li>
+            </ul>
+        </div>
+    </div>
+    <h3>Temario</h3>
+    <ol id="modelo">
+        <li>
+            HTML
+            <a target="_blank" href="https://es.wikipedia.org/wiki/HTML">
+                <figure>
+                    <img src="HTML5_logo_and_wordmark.svg.webp" alt="logo html" width="300">
+                    <figcaption>Logo HTML</figcaption>
+                </figure>
+            </a>
+        </li>
+        <li>
+            CSS
+            <a target="_blank" href="https://es.wikipedia.org/wiki/CSS">
+                <figure>
+                    <img src="descarga.png" alt="logo css" width="300">
+                    <figcaption>Logo CSS</figcaption>
+                </figure>
+            </a>
+        </li>
+        <li>
+            Javascript
+            <a target="_blank" href="https://es.wikipedia.org/wiki/Javascript">
+                <figure>
+                    <img src="JavaScript-logo-600x375.png" alt="javascript logo" width="300">
+                    <figcaption>Logo Javascript</figcaption>
+                </figure>
+            </a>
+        </li>
     </ol>
-    <footer style="background-color: lightgray; border: 2px solid black; padding-left: 20px;">
-            <h2>Quiero informacion del curso</h2>
-        <input class = "inputs" type="text" name="nombre" placeholder="Nico Segovia" required>
-        <br>
-        <input class = "inputs" type="email" name="correo" placeholder="ejemplo@outlook.com" required>
-        <br>
-        <input id = "inputbutton" type="submit" value="Enviar">
+    <footer id="learning" style="background-color: lightgray; border: 2px solid black; padding-left: 20px;">
+        <h2>Quiero informacion del curso</h2>
+        <form>
+            <input class="inputs" type="text" name="nombre" placeholder="Nico Segovia" required>
+            <br>
+            <input class="inputs" type="email" name="correo" placeholder="ejemplo@outlook.com" required>
+            <br>
+            <input id="inputbutton" type="submit" value="Enviar">
+        </form>
         <a href="https://impulso-digital-sgo.netlify.app">Impulso Digital Sgo</a>
     </footer>
 </body>
+
 </html>
