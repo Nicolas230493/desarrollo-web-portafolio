@@ -25,6 +25,11 @@ footer {
     border: 2px solid black;
     color: black;
     padding: 20px;
+
+    textarea.inputs{
+        height: 5em;
+        font-family:inherit;
+    }
 }
 
 footer h2 {
