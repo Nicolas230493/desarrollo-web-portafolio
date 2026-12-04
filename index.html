@@ -72,7 +72,7 @@
     </ol>
     <footer id="learning">
         <h2>Quiero informacion del curso</h2>
-        <form action="">
+        <form action="" id="formulario">
             <label for="nombre">Nombre del Interesado:</label>
             <input class="inputs" id="nombre" type="text" name="nombre" placeholder="Nico Segovia" required required pattern="[A-Za-z\s]+">
             <br>
@@ -81,7 +81,7 @@
             <br>
             <label for="comentarios">Comente brevemente que le gustaria saber:(opcional)</label>
             <textarea class="inputs" id="comentarios" name="comentarios" type="text" placeholder="Tengo interes en..."> </textarea>
-            <input id="inputbutton" type="submit" value="Enviar">
+            <input id="inputbutton" type="submit" value="Enviar" onclick="actionformulario(event)">
         </form>
         <a href="https://impulso-digital-sgo.netlify.app">Impulso Digital Sgo</a>
     </footer>
