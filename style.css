@@ -217,3 +217,52 @@ article a:hover {
     color: black;
     font-weight: bold;
 }
+
+/* ---------- Keyframes ---------- */
+@keyframes aparecer{
+    from{
+        filter: blur(0.5rem);
+    }
+    to{
+        filter: blur(0);
+    }
+}
+
+@keyframes mover{
+    from{
+        opacity: 0;
+        transform: translateY(200px);
+    }
+    to{
+        opacity: 3;
+        transform: translateY(0);
+    }
+}
+
+@keyframes rotar{
+    0%{
+        transform: rotateY(0deg);
+    }
+    50%{
+        transform: rotateY(90deg);
+    }
+    100%{
+        transform: rotateY(0deg);
+    }
+}
+
+#title {
+    animation: aparecer 2.5s ease-in, aparecer 3s ease-in-out;
+}
+
+#home {
+    animation: mover 2.5s ease-in;
+}
+
+img{
+    animation: rotar 2s linear infinite;
+}
+
+img:hover{
+    animation:none;
+}
