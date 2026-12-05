@@ -8,3 +8,4 @@ function actionformulario(event) {
     console.log("Estoy en mi function actionformulario");
     formulario.reset();
 }
+
