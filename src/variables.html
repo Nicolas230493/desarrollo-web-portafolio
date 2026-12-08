@@ -35,6 +35,47 @@
         <button id="buttonCheck">Comprobar mis Datos</button>
         <p id="datatype_practice"></p>
         </div>
+        <br>
+
+        <div id="calculadora">
+            <form action="">
+            <input type="number" id="number1">
+            <input type="number" id="number2">
+            <br>
+            <button type="button" class="numerador" onclick="sumar()">Sumar</button>
+            <button type="button" class="numerador" onclick="restar()">Restar</button>
+            <button type="button" class="numerador" onclick="multiplicar()">Multiplicar</button>
+            <button type="button" class="numerador" onclick="dividir()">Dividir</button>
+            </form>
+            <input type="text" id="resultado" value="0" disabled>
+        </div>
+        <br>
+        <div id="comparador">
+            <form action="" id="comparadorForm">
+                <input type="text" id="comparador1">
+                <input type="text" id="comparador2">
+                <br>
+                <button type="submit">Comparacion</button>
+            </form>
+            <p id="resultadocomparador"></p>
+        </div>
+
+        <br>
+        <div id="funciones">
+            <h2>Funciones en JavaScript</h2>
+            <i> Clase 19 -</i> <b>Funciones en Javascript</b>
+            <br>
+            <button onclick="traermisCursos()">Traer informacion</button>
+            <p id="resultadoFunciones"></p>
+        </div>
+
+        <div id="DOM">
+            <h2>HTML Generado por DOM</h2>
+            <i>Clase 20 -</i> <b>DOM en Javascript</b>
+            <br>
+            <button onclick="crearDiv()">Crear Div por medio del DOM</button>
+            <button onclick="eliminarDiv()">Eliminar Div por medio del DOM</button>
+        </div>
     </main>
 </body>
 </html>
